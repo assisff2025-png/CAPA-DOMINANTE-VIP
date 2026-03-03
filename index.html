@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capa Dominante</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family: 'Montserrat', sans-serif;
+background: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+color:white;
+text-align:center;
+}
+
+.overlay{
+background: rgba(0,0,0,0.85);
+padding:40px 20px;
+}
+
+h1{
+font-family:'Bebas Neue', sans-serif;
+font-size:60px;
+color:#ff1e1e;
+letter-spacing:3px;
+}
+
+.tag{
+font-size:20px;
+margin:10px 0;
+color:#00ff88;
+font-weight:bold;
+}
+
+.price{
+margin-top:30px;
+}
+
+.old{
+text-decoration:line-through;
+color:#aaa;
+font-size:25px;
+}
+
+.new{
+font-size:45px;
+color:#00ff88;
+font-weight:bold;
+}
+
+.timer{
+font-size:25px;
+color:#ff1e1e;
+margin-top:10px;
+}
+
+.button{
+background:#00ff88;
+color:black;
+padding:15px 35px;
+font-size:18px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+display:inline-block;
+margin-top:20px;
+transition:0.3s;
+}
+
+.button:hover{
+background:#ff1e1e;
+color:white;
+transform:scale(1.1);
+}
+
+.gallery{
+margin-top:40px;
+}
+
+.gallery img{
+width:300px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 0 20px rgba(0,255,136,0.5);
+}
+
+footer{
+margin-top:40px;
+font-size:12px;
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>CAPA DOMINANTE</h1>
+
+<div class="tag">🔥 Saia do Amarelo e só dê o Vermelho, Lá ele kkkk</div>
+<div class="tag">🎯 Transforme cada troca em HEADSHOT</div>
+<div class="tag">💀 Só sobe quem domina a mira</div>
+<div class="tag">🚀 Pare de errar tiro fácil</div>
+<div class="tag">🏆 Jogue como lobby de campeonato</div>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1606813909028-21c75b8a5c4f?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1598550880863-4e8aa7d6d0d7?auto=format&fit=crop&w=800&q=80">
+</div>
+
+<div class="price">
+<div class="old">De R$59,90</div>
+<div class="new">Por apenas R$19,99</div>
+<div class="timer">⏳ Oferta relâmpago por tempo limitado!</div>
+</div>
+
+<a href="https://pay.kiwify.com.br/nV29qGR" class="button">🔥 QUERO DOMINAR AGORA</a>
+
+<footer>
+Produto digital baseado em configuração e treinamento.
+Não envolve qualquer prática ilegal.
+</footer>
+
+</div>
+
+<script>
+// Contador de 10 minutos
+var countDownDate = new Date().getTime() + (10 * 60 * 1000);
+
+var x = setInterval(function() {
+
+var now = new Date().getTime();
+var distance = countDownDate - now;
+
+var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+document.querySelector(".timer").innerHTML =
+"⏳ Oferta acaba em: " + minutes + "m " + seconds + "s";
+
+if (distance < 0) {
+clearInterval(x);
+document.querySelector(".timer").innerHTML = "⚠️ Oferta Encerrada!";
+}
+}, 1000);
+</script>
+
+</body>
+</html>
